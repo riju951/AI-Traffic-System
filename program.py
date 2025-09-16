@@ -1,4 +1,4 @@
-f = open("out.txt", "r")
+f = open("outlet.txt", "r")
 no_of_vehicles=[]
 no_of_vehicles.append(int(f.readline()))
 no_of_vehicles.append(int(f.readline()))
